@@ -2,6 +2,7 @@
 
 ## Version X.Y.Z (YYYY-MM-DD)
 
+- Fix too short timeout within Playwright JS redirection patcher (Thanks to @PhMemmel !)
 - Update Python dependencies
 
 
