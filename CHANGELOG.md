@@ -1,6 +1,6 @@
 # Changelog
 
-## Version X.Y.Z (YYYY-MM-DD)
+## Version 5.1.5 (2026-12-09)
 
 - Fix too short timeout within Playwright JS redirection patcher (Thanks to @PhMemmel !)
 - Update Python dependencies
