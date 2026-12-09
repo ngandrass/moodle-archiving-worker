@@ -1,5 +1,10 @@
 # Changelog
 
+## Version X.Y.Z (YYYY-MM-DD)
+
+- Update Python dependencies
+
+
 ## Version 5.1.4 (2026-11-20)
 
 - Replace Moodle polyfill usage in readiness probe with vanilla JS for Moodle 6.0 compatibility (Thanks to @PhMemmel !)
