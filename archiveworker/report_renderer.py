@@ -146,8 +146,10 @@ async def render_html_to_pdf(
         :return: None
         """
         try:
-            # Perform request
-            response = await route.fetch(timeout=Config.REQUEST_TIMEOUT_SEC if not Config.UNIT_TESTS_RUNNING else 0.1)
+            # Perform request (Playwright expects the timeout in milliseconds)
+            response = await route.fetch(
+                timeout=Config.REPORT_WAIT_FOR_NAVIGATION_TIMEOUT_SEC * 1000 if not Config.UNIT_TESTS_RUNNING else 0.1
+            )
 
             # Remove code that redirects to the login page
             body_original = await response.text()
